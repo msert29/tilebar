@@ -1,0 +1,16 @@
+# Build artifacts
+.build/
+build/
+DerivedData/
+*.xcarchive
+*.zip
+*.dmg
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+*.xcuserdatad/
+.swiftpm/
+
+# macOS clutter
+.DS_Store

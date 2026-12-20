@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Tilebar</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Tilebar uses Apple Events to control Music and Spotify playback, toggle macOS Dark Mode, and read unread Mail counts when those widgets are active.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Tilebar reads your upcoming calendar events and meeting links only when you add a Calendar or Meeting widget.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Tilebar displays today's schedule and upcoming meetings on your dock.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Tilebar displays and checks off your reminders inline when you add the Reminders widget.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>Tilebar shows and completes reminders directly from your dock.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Tilebar uses Contacts optionally to enrich meeting details.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Tilebar reads your latest photo only when you add the Recent Photo widget.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Tilebar accesses the microphone when you record a Voice Memo or monitor mic mute status.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Tilebar optionally uses your city location for local Weather widgets.</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Tilebar uses Screen Recording for live App Switcher previews and interactive Screenshot Capture.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Tilebar watches your screenshot folder when you add the Recent Screenshots widget.</string>
+</dict>
+</plist>
